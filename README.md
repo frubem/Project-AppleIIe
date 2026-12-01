@@ -23,8 +23,9 @@ architecture while documenting the full hardware development process.
 9) GraphicPlus: https://github.com/frubem/GraphicPlus
 10) DAN ][ Controller: Apple II Storage Interface, Network Interface, FTP Server: https://github.com/frubem/Apple2Card
 11) MockingBoard2K: https://github.com/frubem/mockingboard2k
-12) Apple ][ joystick Adapter: https://github.com/frubem/Apple2-Joystick-Adapter
-13) A2VGA Audio: https://github.com/frubem/a2vga_audio
+12) Apple ][ Gamepad: https://github.com/frubem/appleii-gamepad
+13) Apple ][ joystick Adapter: https://github.com/frubem/Apple2-Joystick-Adapter
+14) A2VGA Audio: https://github.com/frubem/a2vga_audio
 
 ## Programs
 Includes AppleSoft BASIC programs and 6502 assembly examples built with the Merlin assembler.
