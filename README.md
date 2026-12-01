@@ -14,18 +14,19 @@ architecture while documenting the full hardware development process.
 
 1) Nuova Elettronica DELTA Computer Motherboard: https://github.com/frubem/NE_Delta_Schematics
 2) DELTA Redux Keyboard: https://github.com/frubem/Delta_Redux_KB
-3) Professional Digital Cassette Recorder for 8-bit Machines: https://github.com/frubem/powadcr
-4) DiskII Controller Card: https://github.com/frubem/DiskII
-5) SDisk2 Floppy Drive Emulator: https://github.com/frubem/SDisk2
-6) SmartDisk II Liron Disk Controller: https://github.com/frubem/SmartDiskII
-7) SmartDisk II Floppy Drive Emulator: https://github.com/frubem/AppleIIDiskIIStm32F411
-8) SuperSerial: https://github.com/frubem/SuperSerial
-9) GraphicPlus: https://github.com/frubem/GraphicPlus
-10) DAN ][ Controller: Apple II Storage Interface, Network Interface, FTP Server: https://github.com/frubem/Apple2Card
-11) MockingBoard2K: https://github.com/frubem/mockingboard2k
-12) Apple ][ Gamepad: https://github.com/frubem/appleii-gamepad
-13) Apple ][ joystick Adapter: https://github.com/frubem/Apple2-Joystick-Adapter
-14) A2VGA Audio: https://github.com/frubem/a2vga_audio
+3) NE558 drop-in replacement: https://github.com/frubem/ne558_replacement
+4) Professional Digital Cassette Recorder for 8-bit Machines: https://github.com/frubem/powadcr
+5) DiskII Controller Card: https://github.com/frubem/DiskII
+6) SDisk2 Floppy Drive Emulator: https://github.com/frubem/SDisk2
+7) SmartDisk II Liron Disk Controller: https://github.com/frubem/SmartDiskII
+8) SmartDisk II Floppy Drive Emulator: https://github.com/frubem/AppleIIDiskIIStm32F411
+9) SuperSerial: https://github.com/frubem/SuperSerial
+10) GraphicPlus: https://github.com/frubem/GraphicPlus
+11) DAN ][ Controller: Apple II Storage Interface, Network Interface, FTP Server: https://github.com/frubem/Apple2Card
+12) MockingBoard2K: https://github.com/frubem/mockingboard2k
+13) Apple ][ Gamepad: https://github.com/frubem/appleii-gamepad
+14) Apple ][ joystick Adapter: https://github.com/frubem/Apple2-Joystick-Adapter
+15) A2VGA Audio: https://github.com/frubem/a2vga_audio
 
 ## Programs
 Includes AppleSoft BASIC programs and 6502 assembly examples built with the Merlin assembler.
