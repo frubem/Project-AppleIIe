@@ -27,6 +27,8 @@ architecture while documenting the full hardware development process.
 13) Apple ][ Gamepad: https://github.com/frubem/appleii-gamepad
 14) Apple ][ joystick Adapter: https://github.com/frubem/Apple2-Joystick-Adapter
 15) A2VGA Audio: https://github.com/frubem/a2vga_audio
+16) Apple II VDP Board: https://github.com/frubem/AppleII_VDP-Board
+17) Apple II PCPI AppliCard: https://github.com/frubem/AppleII_PCPI-AppliCard 
 
 ## Programs
 Includes AppleSoft BASIC programs and 6502 assembly examples built with the Merlin assembler.
