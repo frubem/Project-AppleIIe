@@ -14,7 +14,7 @@ architecture while documenting the full hardware development process.
 
 1) Nuova Elettronica DELTA Computer Motherboard: https://github.com/frubem/NE_Delta_Schematics
 2) DELTA Redux Keyboard: https://github.com/frubem/Delta_Redux_KB
-3) NE558 drop-in replacement: https://github.com/frubem/ne558_replacement
+3) NE558 drop-in replacement: https://github.com/frubem/NE558_Replacement
 4) Professional Digital Cassette Recorder for 8-bit Machines: https://github.com/frubem/powadcr
 5) DiskII Controller Card: https://github.com/frubem/DiskII
 6) SDisk2 Floppy Drive Emulator: https://github.com/frubem/SDisk2
